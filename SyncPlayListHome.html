@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+    <div class="relative w-full min-h-screen overflow-hidden bg-[#020617]">
+        <!-- Primera capa de gradiente radial -->
+        <div class="absolute top-0 left-0 w-full h-screen z-1"
+            style="background: radial-gradient(100% 139% at 99% 25%, rgba(219,219,255,0.22) 0%, rgba(110,108,108,0.03) 50%, rgba(60,60,60,0) 100%);">
+        </div>
+
+        <!-- Patrón de puntos -->
+        <div class="absolute inset-0 w-full h-full z-2"
+            style="background-image: radial-gradient(rgba(120,120,153,0.14) 1px, transparent 1px); background-size: 16px 16px;">
+        </div>
+
+        <!-- Contenido principal -->
+        <div class="relative z-10">
+            <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md">
+                <nav class="max-w-7xl mx-auto px-4 lg:px-8 h-16 flex items-center justify-between">
+                    <!-- Logo -->
+                    <div class="flex items-center">
+                        <h1 class="text-white text-xl font-bold">SYNC PLAYLIST</h1>
+                    </div>
+
+                    <!-- Menu de navegación -->
+                    <ul class="hidden md:flex items-center gap-8">
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Salas</a></li>
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Acerca de</a></li>
+                    </ul>
+
+                    <!-- Botón de acción -->
+                    <div class="flex items-center gap-4">
+                        <button class="px-4 py-2 bg-white/10 hover:bg-white/20 text-white rounded-lg transition-colors backdrop-blur-sm border border-white/20">
+                            Crear Sala
+                        </button>
+                    </div>
+                </nav>
+            </header>
+
+            <main class="pt-20 max-w-7xl w-full mx-auto px-4 lg:px-8">
+               <section class="flex flex-col justify-center items-center mt-8 lg:mt-24">
+                 <h1 class="flex items-center justify-center md:justify-start font-bold mb-2 text-transparent md:text-start text-5xl md:text-5xl lg:text-6xl bg-clip-text"
+                    style="background-image: linear-gradient(to bottom right, #fff, rgba(255, 255, 255, 0.08));">
+                    SYNC PLAYLIST
+                </h1>
+                <p
+                    class="col-span-3 text-pretty font-normal text-[#64748b] dark:text-muted-[#94a3b8] leading-7 text-xl md:text-start text-center">
+                    Crea salas personalizadas para escuchar musica <strong class="font-semibold">en tiempo real</strong>
+                    con amigos
+                </p>
+               </section>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>
